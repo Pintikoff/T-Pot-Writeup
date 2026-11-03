@@ -113,6 +113,7 @@ Not every event is an attack. For example, P0f logged a connection from my VPS t
 - **There can be two firewalls:** a port has to be allowed by both the cloud firewall and the server's own rules.
 - **"Open" needs checking:** the port ranges keep the dashboard private, and I test that by trying to reach it from outside.
 - **Logs need interpretation:** a location isn't proof of who is behind an attack, and some events come from your own system.
+- **Analyze logs** this is my first step into SOC analysis
 
 ## Safety
 
