@@ -3,6 +3,9 @@
 
 I set up T-Pot on a free Oracle Cloud VPS to see how bots and attackers behave on the public internet. This writeup covers how I installed it, how I kept the management ports private, and what I saw in the first few hours.
 
+<img width="1902" height="987" alt="TPot_Map" src="https://github.com/user-attachments/assets/ac950d64-06b1-4e35-9b77-c189e2a46419" />
+
+
 **Why T-Pot:** it runs on arm64, combines more than 20 honeypots, and includes Kibana dashboards and a live attack map.
 
 ## My setup
