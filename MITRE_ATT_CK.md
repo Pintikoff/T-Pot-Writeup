@@ -6,6 +6,8 @@
 - Commands: 10,000 `cowrie.command.input` rows, 28 Nov – 8 Dec (a second command export with 9,483 rows is a subset of this one)
 - Logins and downloads: 10,000 `cowrie.login.*` and `cowrie.session.file_download` rows, 5 Dec 19:32 – 8 Dec 21:46 UTC
 
+<img width="1917" height="987" alt="TPot_Input" src="https://github.com/user-attachments/assets/8f28207e-96c6-4160-bcf5-032c5f752244" />
+
 ---
 
 ## Summary
